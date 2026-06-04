@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Will WANG — Marketing & Branding</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700;9..40,900&display=swap" rel="stylesheet">
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'DM Sans', -apple-system, BlinkMacSystemFont, sans-serif; background: #fff; color: #111; -webkit-font-smoothing: antialiased; }
+
+.hero { min-height: 100vh; display: flex; align-items: center; justify-content: center; background: #facc15; padding: 40px; position: relative; overflow: hidden; }
+.hero::after { content: 'MARKETING'; position: absolute; font-size: 20vw; font-weight: 900; color: rgba(0,0,0,.04); top: 50%; left: 50%; transform: translate(-50%, -50%); letter-spacing: -.05em; pointer-events: none; white-space: nowrap; }
+.hero-content { text-align: center; position: relative; z-index: 1; max-width: 850px; }
+.hero-content h1 { font-size: 6rem; font-weight: 900; letter-spacing: -.04em; line-height: .9; margin-bottom: 36px; color: #111; }
+.splat { display: inline-block; background: #111; color: #facc15; padding: 0 16px; }
+
+.tagline { font-family: 'DM Sans', sans-serif; max-width: 760px; margin: 0 auto; text-align: justify; }
+.tagline p { margin-bottom: 14px; font-size: 1rem; line-height: 1.7; color: #333; }
+.tagline p:last-child { margin-bottom: 0; }
+.tagline .bold { font-weight: 700; color: #111; }
+.tagline .highlight { font-weight: 700; color: #111; }
+
+.brand-strip { margin-top: 14px; max-width: 540px; margin-left: auto; margin-right: auto; }
+.brand-strip img { width: 100%; height: auto; display: block; }
+
+.skills-strip { margin-top: 14px; display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; }
+.skills-strip .skill-tag { font-size: .85rem; font-weight: 600; padding: 8px 18px; background: #111; color: #facc15; border-radius: 100px; letter-spacing: .01em; transition: all .2s; }
+.skills-strip .skill-tag:hover { background: #333; transform: translateY(-1px); }
+
+.stats-bar { display: flex; justify-content: center; gap: 48px; padding: 40px; background: #111; color: white; }
+.stats-bar .item { text-align: center; }
+.stats-bar .num { font-size: 3.5rem; font-weight: 900; display: block; line-height: 1; }
+.stats-bar .lbl { font-size: .8rem; color: #888; margin-top: 4px; }
+</style>
+</head>
+<body>
+<section class="hero">
+  <div class="hero-content">
+    <h1>Will <span class="splat">WANG</span></h1>
+    
+    <div class="tagline">
+      <p><strong>Native-equivalent bilingual Marketing Leader</strong> with 10 years of expertise driving commercial growth for global icons including <strong class="bold">AirAsia</strong>, <strong class="bold">Red Bull</strong>, <strong class="bold">JCDecaux</strong>, and <strong class="bold">Uber</strong>.</p>
+      
+      <p>A specialist in Integrated Marketing (IMC), orchestrating high-stakes brand management, precision advertising, and cross-functional collaborations across China and global markets.</p>
+      
+      <p>Proven track record transforming complex regional insights into scalable results — <strong class="highlight">200M+</strong> campaign views and exceeding <strong class="highlight">GMV targets by 34%</strong>.</p>
+    </div>
+
+    <div class="brand-strip">
+      <img src="/Users/willwang/Documents/Codex/2026-06-04/new-chat-9/outputs/logos/logo-user.png" alt="AirAsia · Red Bull · JCDecaux · Uber">
+    </div>
+    <div class="skills-strip">
+      <span class="skill-tag">Integrated Marketing</span>
+      <span class="skill-tag">Marketing Strategy</span>
+      <span class="skill-tag">OOH Advertising</span>
+      <span class="skill-tag">Digital Marketing</span>
+      <span class="skill-tag">Content Generation</span>
+      <span class="skill-tag">Branding Campaign</span>
+      <span class="skill-tag">Public Relations</span>
+    </div>
+
+  </div>
+</section>
+<div class="stats-bar">
+  <div class="item"><span class="num">200M+</span><span class="lbl">Campaign Views</span></div>
+  <div class="item"><span class="num">124%</span><span class="lbl">Sales Target</span></div>
+  <div class="item"><span class="num">7M+</span><span class="lbl">Consumers</span></div>
+  <div class="item"><span class="num">4</span><span class="lbl">Intl Awards</span></div>
+</div>
+</body>
+</html>
